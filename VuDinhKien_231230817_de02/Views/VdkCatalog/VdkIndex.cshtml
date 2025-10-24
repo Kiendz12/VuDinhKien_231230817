@@ -1,0 +1,55 @@
+﻿@model IEnumerable<VdkCatalog>
+
+@{
+    ViewData["Title"] = "Danh Sách Danh Mục (VdkCatalog)";
+}
+
+<h1>Danh Sách Danh Mục</h1>
+
+<p>
+    <a asp-action="VdkAdd" class="btn btn-primary">Thêm Mới</a>
+</p>
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.vdkCateName)</th>
+            <th>Giá (Price)</th>
+            <th>Số lượng (Qty)</th>
+            <th>Thành tiền (Price * Qty)</th>
+            <th>Ảnh</th>
+            <th>Trạng thái</th>
+            <th>Thao tác</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.vdkCateName)</td>
+                <td>@item.vdkCatePrice.ToString("N0") VNĐ</td>
+                <td>@Html.DisplayFor(modelItem => item.vdkCateQty)</td>
+
+                <td>@item.vdkThanhTien.ToString("N0") VNĐ</td>
+
+                <td>@Html.DisplayFor(modelItem => item.vdkPicture)</td>
+
+                <td>
+                    @if (item.vdkCateActive)
+                    {
+                        <span class="badge bg-success">Active</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">Non-Active</span>
+                    }
+                </td>
+
+                <td>
+                    <a asp-action="VdkEdit" asp-route-id="@item.vdkId">Sửa</a> |
+                    <a asp-action="VdkView" asp-route-id="@item.vdkId">Xem</a> |
+                    <a asp-action="VdkDelete" asp-route-id="@item.vdkId">Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,53 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = VuDinhKien_231230817_de02
+build_property.RootNamespace = VuDinhKien_231230817_de02
+build_property.ProjectDir = C:\Users\HQLap\source\repos\VuDinhKien_231230817_de02\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\HQLap\source\repos\VuDinhKien_231230817_de02
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/HQLap/source/repos/VuDinhKien_231230817_de02/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/HQLap/source/repos/VuDinhKien_231230817_de02/Views/VdkCatalog/VdkIndex.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmRrQ2F0YWxvZ1xWZGtJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/HQLap/source/repos/VuDinhKien_231230817_de02/Views/vdkHome/VdkAbout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcdmRrSG9tZVxWZGtBYm91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/HQLap/source/repos/VuDinhKien_231230817_de02/Views/vdkHome/VdkContact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcdmRrSG9tZVxWZGtDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/HQLap/source/repos/VuDinhKien_231230817_de02/Views/vdkHome/VdkIndex.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcdmRrSG9tZVxWZGtJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/HQLap/source/repos/VuDinhKien_231230817_de02/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/HQLap/source/repos/VuDinhKien_231230817_de02/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/HQLap/source/repos/VuDinhKien_231230817_de02/Views/Shared/_VdkLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WZGtMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-oufao0lrbl
